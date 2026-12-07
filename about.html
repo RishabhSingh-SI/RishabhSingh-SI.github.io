@@ -135,7 +135,7 @@ button.cta{border:0;font:600 17px/1 Inter,system-ui,sans-serif;cursor:pointer}
 .cf-msg.err{color:#b3261e}
 .cf-alt{margin:0;font-size:14px;color:var(--mute)}.cf-alt b{color:var(--ink);font-weight:600;-webkit-user-select:all;user-select:all}
 .cform .mcopy{margin-left:6px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13px Inter,sans-serif;border-radius:999px;padding:0 12px;min-height:32px;cursor:pointer}
-.cform.sent{gap:8px}.cf-done{margin:0;font:500 18px/1.45 Inter,system-ui,sans-serif;color:var(--ink)}.cf-done b{font-weight:600}
+.cform.cf-mail>*:not(.cf-alt){display:none!important}.cform.cf-mail .cf-alt{font-size:16px}.cform.sent{gap:8px}.cf-done{margin:0;font:500 18px/1.45 Inter,system-ui,sans-serif;color:var(--ink)}.cf-done b{font-weight:600}
 .cform.dk{background:rgba(11,12,17,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:rgba(255,255,255,.14);margin:18px 0 0;box-shadow:0 24px 60px rgba(0,0,0,.35)}
 .cform.dk label{color:rgba(255,255,255,.78)}
 .cform.dk input,.cform.dk textarea{background:rgba(255,255,255,.06);color:#fff;border-color:rgba(255,255,255,.2)}
@@ -261,10 +261,12 @@ a.card{--acc:var(--ink)}
 <p class="cf-msg" role="status" aria-live="polite"></p><p class="cf-alt">Prefer email? <b class="cf-em"></b> <button type="button" class="mcopy">Copy</button></p>
 </form></footer>
 <script>
-{const EM=[..."moc.liamg@pvb91hbahsir"].reverse().join(''),URL_="http://127.0.0.1:8766/exec",RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+{const EM=[..."moc.liamg@pvb91hbahsir"].reverse().join(''),URL_="",RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const open=(f,focus)=>{if(f.hidden){f.hidden=false;f.__t1=Date.now();}const b=document.querySelector('.ctalk[aria-controls="'+f.id+'"]');if(b)b.setAttribute('aria-expanded','true');
-  if(focus){const i=f.querySelector('input[name=name]');if(i)setTimeout(()=>i.focus({preventScroll:true}),typeof focus==='number'?focus:40);}};
+  if(focus&&!f.classList.contains('cf-mail')){const i=f.querySelector('input[name=name]');if(i)setTimeout(()=>i.focus({preventScroll:true}),typeof focus==='number'?focus:40);}};
 window.__cfOpen=open;
+const CAN=!!URL_&&(/github\.io$/.test(location.hostname)||/^(127\.0\.0\.1|localhost)$/.test(location.hostname));
+if(!CAN&&EM)document.querySelectorAll('.cform').forEach(f=>{f.classList.add('cf-mail');const a=f.querySelector('.cf-alt');if(a&&a.firstChild)a.firstChild.textContent='Write to me at ';});
 document.querySelectorAll('.ctalk').forEach(b=>b.addEventListener('click',()=>{const f=document.getElementById(b.getAttribute('aria-controls'));if(!f)return;open(f,true);
   requestAnimationFrame(()=>f.scrollIntoView({behavior:RM?'auto':'smooth',block:'nearest'}));}));
 const say=(f,t,err)=>{const m=f.querySelector('.cf-msg');if(!m)return;m.textContent=t;m.classList.toggle('err',!!err);};
