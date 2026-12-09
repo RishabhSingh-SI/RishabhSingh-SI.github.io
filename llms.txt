@@ -22,3 +22,11 @@ About 5 years as a product manager leading teams of developers (Trigensoft, 2021
 - [About](https://rishabhsingh-si.github.io/about.html)
 - [Resume](https://rishabhsingh-si.github.io/resume.html)
 - Contact: use the form at the bottom of any page.
+
+<!-- signal:start -->
+## Signal: daily notes on what's changing
+
+Daily notes by Rishabh Singh: What changed in the world today, and who will need help because of it. Index: https://rishabhsingh-si.github.io/signal/ · RSS: https://rishabhsingh-si.github.io/signal/feed.xml
+
+- [AI agents now use 79% of AI tokens, and EU rules are creating new work](https://rishabhsingh-si.github.io/signal/2026-12-09-agents-run-most-ai-eu-rules-create-work.html) (2026-12-09): AI use has moved from chat to agents: agents now use 79% of tokens on OpenRouter, and prices per token fell 84% in a year. At the same time, the EU now enforces its AI literacy duty, so every company using AI there must train its staff and contractors. Teams need help running agents safely and training people, not more pilots.
+<!-- signal:end -->

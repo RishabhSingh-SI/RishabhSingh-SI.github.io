@@ -1,0 +1,33 @@
+name: indexnow
+
+# Tells Bing (and Yandex, Seznam, Naver) about new Signal posts as soon as they are live.
+on:
+  push:
+    branches: [main]
+    paths: ["signal/**"]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Wait for GitHub Pages to publish
+        run: sleep 150
+      - name: Send new URLs to IndexNow
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          d = json.load(open("signal/indexnow.json"))
+          body = json.dumps({"host": "rishabhsingh-si.github.io", "key": d["key"],
+                             "keyLocation": f"https://rishabhsingh-si.github.io/{d['key']}.txt",
+                             "urlList": d["urls"]}).encode()
+          req = urllib.request.Request("https://api.indexnow.org/indexnow", data=body,
+                                       headers={"Content-Type": "application/json; charset=utf-8"})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print("IndexNow:", r.status, len(d["urls"]), "urls")
+          except urllib.error.HTTPError as e:
+              print("IndexNow:", e.code, e.read()[:200]); raise SystemExit(1 if e.code not in (200, 202) else 0)
+          PY
