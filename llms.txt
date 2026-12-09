@@ -28,5 +28,6 @@ About 5 years as a product manager leading teams of developers (Trigensoft, 2021
 
 Daily notes by Rishabh Singh: What changed in the world today, and who will need help because of it. Index: https://rishabhsingh-si.github.io/signal/ · RSS: https://rishabhsingh-si.github.io/signal/feed.xml
 
+- [What the EU AI literacy rule (Article 4) requires from companies](https://rishabhsingh-si.github.io/signal/guide-eu-ai-act-article-4-ai-literacy.html) (2026-12-10): Every company that provides or uses AI systems in the EU must take measures to build AI literacy in its staff and in others who use AI on its behalf, such as contractors. It has applied since 2 February 2025, national authorities enforce it from 2 August 2026, and no certificate is needed: an internal record of the training is enough.
 - [AI agents now use 79% of AI tokens, and EU rules are creating new work](https://rishabhsingh-si.github.io/signal/2026-12-09-agents-run-most-ai-eu-rules-create-work.html) (2026-12-09): AI use has moved from chat to agents: agents now use 79% of tokens on OpenRouter, and prices per token fell 84% in a year. At the same time, the EU now enforces its AI literacy duty, so every company using AI there must train its staff and contractors. Teams need help running agents safely and training people, not more pilots.
 <!-- signal:end -->
