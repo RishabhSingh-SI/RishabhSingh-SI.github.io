@@ -1,0 +1,24 @@
+# Rishabh Singh
+
+> Product and AI product manager based in Pune, India, open to remote work. Head of Product and Technology at GrowTide Media, where the business runs on AI systems he designed. He puts AI to work in teams with one rule: the AI suggests, a person decides.
+
+About 5 years as a product manager leading teams of developers (Trigensoft, 2021 to 2026, 40+ clients including government-sector work), AI product work since mid-2024, and earlier a blockchain developer and teacher of 1,200+ students.
+
+## Work with AI built in
+
+- [GrowTide Media](https://rishabhsingh-si.github.io/work/growtide.html): AI systems for a creator brand. The AI researches and drafts; a person approves every step.
+- [Origin](https://rishabhsingh-si.github.io/work/origin.html): learning you play, with a study guide on Gemini and a multi-agent story engine with quality gates.
+- [Muzzl](https://rishabhsingh-si.github.io/work/muzzl.html): a permanent ID for every dog, from a short video of its nose (ML model).
+- [Client products at Trigensoft](https://rishabhsingh-si.github.io/work/client-delivery.html): product manager for client blockchain, web and AI products.
+
+## AI for teams
+
+- [AI for your team](https://rishabhsingh-si.github.io/ai.html): AI in your workflow, AI your people actually use, and being found in AI answers (AEO, GEO, AIO).
+
+## More
+
+- [All work](https://rishabhsingh-si.github.io/work.html)
+- [How I work](https://rishabhsingh-si.github.io/how-i-work.html)
+- [About](https://rishabhsingh-si.github.io/about.html)
+- [Resume](https://rishabhsingh-si.github.io/resume.html)
+- Contact: use the form at the bottom of any page.
